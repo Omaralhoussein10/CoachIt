@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoachIt — Forge Your Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      /* Core palette — electric gym energy */
+      --electric: #00D4FF;
+      --electric-dim: rgba(0,212,255,0.15);
+      --electric-glow: rgba(0,212,255,0.35);
+      --neon: #39FF14;
+      --neon-dim: rgba(57,255,20,0.12);
+      --orange: #FF6B35;
+      --orange-dim: rgba(255,107,53,0.15);
+
+      /* Backgrounds */
+      --void: #050A0F;
+      --deep: #080E17;
+      --surface: #0C1520;
+      --surface2: #111D2B;
+      --surface3: #162436;
+      --card: rgba(255,255,255,0.03);
+      --card-hover: rgba(0,212,255,0.06);
+
+      /* Borders */
+      --border: rgba(0,212,255,0.1);
+      --border-bright: rgba(0,212,255,0.3);
+      --border-subtle: rgba(255,255,255,0.06);
+
+      /* Text */
+      --text: #E8F4F8;
+      --text-dim: rgba(232,244,248,0.55);
+      --text-muted: rgba(232,244,248,0.3);
+
+      /* Status */
+      --success: #00E5A0;
+      --danger: #FF4757;
+      --warning: #FFB703;
+
+      /* Typography */
+      --font-display: 'Barlow Condensed', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+
+      /* Effects */
+      --glow-sm: 0 0 20px rgba(0,212,255,0.2);
+      --glow-md: 0 0 40px rgba(0,212,255,0.3);
+      --glow-lg: 0 0 80px rgba(0,212,255,0.2);
+      --shadow: 0 8px 32px rgba(0,0,0,0.6);
+      --shadow-lg: 0 20px 60px rgba(0,0,0,0.7);
+      --radius: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+      --transition: all 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--void);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--void); }
+    ::-webkit-scrollbar-thumb { background: var(--electric); border-radius: 2px; }
+    ::selection { background: var(--electric); color: var(--void); }
+
+    input, textarea, select, button { font-family: var(--font-body); }
+
+    a { text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
